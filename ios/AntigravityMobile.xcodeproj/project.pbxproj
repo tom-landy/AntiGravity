@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7E24F5092DC7739F6A78797D /* AntigravityMobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63DB511BA2D310D83DC35EDA /* AntigravityMobileApp.swift */; };
+		BFBDFC3DD3A5FF73230F683E /* APIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E5D5207EC03456D26AAF4A /* APIModels.swift */; };
+		0A5DFFCFACC072D090728F47 /* BridgeConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89109340372E39EC0BC571EA /* BridgeConfig.swift */; };
+		9045B710CACD002A58610CBA /* BridgeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3149AD12C7DEC7558313081D /* BridgeClient.swift */; };
+		E1E6368E0DC7A2F7AD0DB1B5 /* DraftStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB1CB17C7C0F9A54069D5AFE /* DraftStore.swift */; };
+		39863191FB349C59D8304FE0 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0ED1DCF61B1FCDDCE1098C8 /* KeychainStore.swift */; };
+		4A7CFBB3B30EB1D83705D27D /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2EEB2DFEF3ECB521CC0C6D0 /* AppViewModel.swift */; };
+		7678ED72681CD9645834F6B7 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFB955ABC75A1A051178D10 /* ChatView.swift */; };
+		929863C57BBA0C1399B8FDEC /* ComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AFB497C66B9527573CB455A /* ComposerView.swift */; };
+		8E6FA98BC25ABEC355EA4B9D /* MarkdownRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F399CE2B04C55D33D7836386 /* MarkdownRenderer.swift */; };
+		8F36EA7FFE15CF3341DAD3C4 /* MessageBubbleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA5094038B9C87BACB42824 /* MessageBubbleView.swift */; };
+		E53C1DE319B5D9E65FCCAA50 /* NewSessionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C23BEAE289991DE7D0A20BA /* NewSessionSheet.swift */; };
+		60C7A89BE79535D6070761EB /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE73EBA8E761E96DFFF5EE3 /* RootView.swift */; };
+		A105DBA7588DBB0E62708729 /* SessionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C242D125AC093F952534BE77 /* SessionListView.swift */; };
+		5F9F47F25B0D9C063F0C1F6F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6513A1F22111E1732075DF9 /* SettingsView.swift */; };
+		3853D5B4E4032CE7A5B5B748 /* ToolCallCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B6282131320DC0C2804C04 /* ToolCallCardView.swift */; };
+		E6E36EA71FF5F62709779CA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EE06C197B4BC074E3F839D40 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C14A5C2314012BC65352AA45 /* AntigravityMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AntigravityMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		63DB511BA2D310D83DC35EDA /* AntigravityMobileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AntigravityMobileApp.swift; sourceTree = "<group>"; };
+		53E5D5207EC03456D26AAF4A /* APIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIModels.swift; sourceTree = "<group>"; };
+		89109340372E39EC0BC571EA /* BridgeConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeConfig.swift; sourceTree = "<group>"; };
+		3149AD12C7DEC7558313081D /* BridgeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeClient.swift; sourceTree = "<group>"; };
+		FB1CB17C7C0F9A54069D5AFE /* DraftStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DraftStore.swift; sourceTree = "<group>"; };
+		F0ED1DCF61B1FCDDCE1098C8 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		A2EEB2DFEF3ECB521CC0C6D0 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		BCFB955ABC75A1A051178D10 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		5AFB497C66B9527573CB455A /* ComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerView.swift; sourceTree = "<group>"; };
+		F399CE2B04C55D33D7836386 /* MarkdownRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownRenderer.swift; sourceTree = "<group>"; };
+		DBA5094038B9C87BACB42824 /* MessageBubbleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubbleView.swift; sourceTree = "<group>"; };
+		6C23BEAE289991DE7D0A20BA /* NewSessionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewSessionSheet.swift; sourceTree = "<group>"; };
+		EEE73EBA8E761E96DFFF5EE3 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C242D125AC093F952534BE77 /* SessionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionListView.swift; sourceTree = "<group>"; };
+		A6513A1F22111E1732075DF9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D8B6282131320DC0C2804C04 /* ToolCallCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolCallCardView.swift; sourceTree = "<group>"; };
+		EE06C197B4BC074E3F839D40 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DAB00AA344358885E753E988 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		09B032D975B7451C84C7AB8E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		20C4776D7C13C732152F6246 = {
+			isa = PBXGroup;
+			children = (
+				066238AB4E36F08E41823735 /* AntigravityMobile */,
+				CA1B6B5838DC1965DCCEC44F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CA1B6B5838DC1965DCCEC44F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C14A5C2314012BC65352AA45 /* AntigravityMobile.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		066238AB4E36F08E41823735 /* AntigravityMobile */ = {
+			isa = PBXGroup;
+			children = (
+				63DB511BA2D310D83DC35EDA /* AntigravityMobileApp.swift */,
+				EE06C197B4BC074E3F839D40 /* Assets.xcassets */,
+				DAB00AA344358885E753E988 /* Info.plist */,
+				51B0BC467955DDEA73DF8BB7 /* Models */,
+				F4B86B91F1D387E035137A72 /* Services */,
+				05BFC6EA4F5DA9AA21C5967E /* ViewModels */,
+				CF6796339E8A9315A5115A67 /* Views */,
+			);
+			path = AntigravityMobile;
+			sourceTree = "<group>";
+		};
+		51B0BC467955DDEA73DF8BB7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				53E5D5207EC03456D26AAF4A /* APIModels.swift */,
+				89109340372E39EC0BC571EA /* BridgeConfig.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F4B86B91F1D387E035137A72 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3149AD12C7DEC7558313081D /* BridgeClient.swift */,
+				FB1CB17C7C0F9A54069D5AFE /* DraftStore.swift */,
+				F0ED1DCF61B1FCDDCE1098C8 /* KeychainStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		05BFC6EA4F5DA9AA21C5967E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2EEB2DFEF3ECB521CC0C6D0 /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		CF6796339E8A9315A5115A67 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BCFB955ABC75A1A051178D10 /* ChatView.swift */,
+				5AFB497C66B9527573CB455A /* ComposerView.swift */,
+				F399CE2B04C55D33D7836386 /* MarkdownRenderer.swift */,
+				DBA5094038B9C87BACB42824 /* MessageBubbleView.swift */,
+				6C23BEAE289991DE7D0A20BA /* NewSessionSheet.swift */,
+				EEE73EBA8E761E96DFFF5EE3 /* RootView.swift */,
+				C242D125AC093F952534BE77 /* SessionListView.swift */,
+				A6513A1F22111E1732075DF9 /* SettingsView.swift */,
+				D8B6282131320DC0C2804C04 /* ToolCallCardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		28B2A07C08ADBA8705E5A842 /* AntigravityMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 68975F37F8CC8AEA71479F2C /* Build configuration list for PBXNativeTarget "AntigravityMobile" */;
+			buildPhases = (
+				177AF759E71A2CD3E750FDF5 /* Sources */,
+				09B032D975B7451C84C7AB8E /* Frameworks */,
+				2051EE90BEFD6B361E25BBAC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AntigravityMobile;
+			productName = AntigravityMobile;
+			productReference = C14A5C2314012BC65352AA45 /* AntigravityMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		37685715631AF21448731FAF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					28B2A07C08ADBA8705E5A842 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 95271E0B49C4CCA44679F955 /* Build configuration list for PBXProject "AntigravityMobile" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 20C4776D7C13C732152F6246;
+			productRefGroup = CA1B6B5838DC1965DCCEC44F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				28B2A07C08ADBA8705E5A842 /* AntigravityMobile */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2051EE90BEFD6B361E25BBAC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6E36EA71FF5F62709779CA4 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		177AF759E71A2CD3E750FDF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E24F5092DC7739F6A78797D /* AntigravityMobileApp.swift in Sources */,
+				BFBDFC3DD3A5FF73230F683E /* APIModels.swift in Sources */,
+				0A5DFFCFACC072D090728F47 /* BridgeConfig.swift in Sources */,
+				9045B710CACD002A58610CBA /* BridgeClient.swift in Sources */,
+				E1E6368E0DC7A2F7AD0DB1B5 /* DraftStore.swift in Sources */,
+				39863191FB349C59D8304FE0 /* KeychainStore.swift in Sources */,
+				4A7CFBB3B30EB1D83705D27D /* AppViewModel.swift in Sources */,
+				7678ED72681CD9645834F6B7 /* ChatView.swift in Sources */,
+				929863C57BBA0C1399B8FDEC /* ComposerView.swift in Sources */,
+				8E6FA98BC25ABEC355EA4B9D /* MarkdownRenderer.swift in Sources */,
+				8F36EA7FFE15CF3341DAD3C4 /* MessageBubbleView.swift in Sources */,
+				E53C1DE319B5D9E65FCCAA50 /* NewSessionSheet.swift in Sources */,
+				60C7A89BE79535D6070761EB /* RootView.swift in Sources */,
+				A105DBA7588DBB0E62708729 /* SessionListView.swift in Sources */,
+				5F9F47F25B0D9C063F0C1F6F /* SettingsView.swift in Sources */,
+				3853D5B4E4032CE7A5B5B748 /* ToolCallCardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B6F654F2A1B405E6A68C47E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D31BA08D4C719A4BFA5B79F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ABA28B7BEDDF2E492741F298 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AntigravityMobile/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Antigravity;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tomlandy.antigravity-mobile";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DD3D1FB3E55EC5E9B7B28E63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AntigravityMobile/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Antigravity;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tomlandy.antigravity-mobile";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		95271E0B49C4CCA44679F955 /* Build configuration list for PBXProject "AntigravityMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6F654F2A1B405E6A68C47E7 /* Debug */,
+				D31BA08D4C719A4BFA5B79F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		68975F37F8CC8AEA71479F2C /* Build configuration list for PBXNativeTarget "AntigravityMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABA28B7BEDDF2E492741F298 /* Debug */,
+				DD3D1FB3E55EC5E9B7B28E63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 37685715631AF21448731FAF /* Project object */;
+}
